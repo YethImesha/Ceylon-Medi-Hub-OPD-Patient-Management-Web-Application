@@ -1,0 +1,2 @@
+# Ceylon-Medi-Hub-OPD-Patient-Management-Web-Application
+The OPD and Patient Management System is a web platform designed to digitize and unify outpatient services across public and private hospitals. It eliminates long wait times and fragmented care by centralizing patient medical histories and automating clinical workflows like appointments and prescriptions. Built with PHP Laravel, MySQL, and NodeJS.
